@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "status": "ok",
-  "deal": 251,
-  "recv": 2021,
-  "recvDay": 151,
-  "pushedAt": "2026-12-24 18:20:04",
+  "deal": 262,
+  "recv": 2157,
+  "recvDay": 136,
+  "pushedAt": "2026-12-25 18:07:55",
   "err": "",
   "source": "rank_push"
 }
