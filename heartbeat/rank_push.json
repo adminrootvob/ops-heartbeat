@@ -1,10 +1,10 @@
 {
-  "date": "2027-01-01",
-  "status": "ok",
-  "deal": 327,
-  "recv": 2817,
-  "recvDay": 69,
-  "pushedAt": "2027-01-01 18:06:10",
-  "err": "",
+  "date": "2027-01-02",
+  "status": "rest",
+  "deal": 0,
+  "recv": 0,
+  "recvDay": 0,
+  "pushedAt": "",
+  "err": "昨日无接待页签/数据未录入",
   "source": "rank_push"
 }
